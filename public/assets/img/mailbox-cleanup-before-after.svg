@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+  <rect width="760" height="380" rx="16" fill="#ffffff"/>
+  <text x="380" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#222">메일함 정리 전 → 후</text>
+  <text x="300" y="86" text-anchor="middle" font-size="15" fill="#888">정리 전</text>
+  <text x="620" y="86" text-anchor="middle" font-size="15" fill="#888">정리 후</text>
+  <line x1="520" y1="70" x2="520" y2="340" stroke="#eee" stroke-width="2"/>
+
+  <!-- 네이버 -->
+  <text x="40" y="136" font-size="18" font-weight="700" fill="#333">네이버</text>
+  <rect x="160" y="114" width="113" height="32" rx="6" fill="#f2a65a"/>
+  <text x="283" y="136" font-size="16" fill="#333">3,000개쯤</text>
+  <text x="620" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#2e9e6b">정리 끝 ✓</text>
+
+  <!-- Gmail 1 -->
+  <text x="40" y="216" font-size="18" font-weight="700" fill="#333">Gmail 1</text>
+  <rect x="160" y="194" width="226" height="32" rx="6" fill="#e5674f"/>
+  <text x="396" y="216" font-size="16" fill="#333">6,000개쯤</text>
+  <rect x="545" y="194" width="150" height="32" rx="6" fill="none" stroke="#bbb" stroke-dasharray="6 4"/>
+  <text x="620" y="215" text-anchor="middle" font-size="14" fill="#999">[정리 후 개수]</text>
+
+  <!-- Gmail 2 -->
+  <text x="40" y="296" font-size="18" font-weight="700" fill="#333">Gmail 2</text>
+  <rect x="160" y="274" width="113" height="32" rx="6" fill="#e5674f"/>
+  <text x="283" y="296" font-size="16" fill="#333">3,000개쯤</text>
+  <rect x="545" y="274" width="150" height="32" rx="6" fill="none" stroke="#bbb" stroke-dasharray="6 4"/>
+  <text x="620" y="295" text-anchor="middle" font-size="14" fill="#999">[정리 후 개수]</text>
+
+  <text x="380" y="362" text-anchor="middle" font-size="13" fill="#aaa">Gmail은 AI랑 통화하면서 기준만 말하고 맡겼다</text>
+</svg>
