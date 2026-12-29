@@ -15,15 +15,13 @@
   <text x="40" y="216" font-size="18" font-weight="700" fill="#333">Gmail 1</text>
   <rect x="160" y="194" width="226" height="32" rx="6" fill="#e5674f"/>
   <text x="396" y="216" font-size="16" fill="#333">6,000개쯤</text>
-  <rect x="545" y="194" width="150" height="32" rx="6" fill="none" stroke="#bbb" stroke-dasharray="6 4"/>
-  <text x="620" y="215" text-anchor="middle" font-size="14" fill="#999">[정리 후 개수]</text>
+  <text x="620" y="216" text-anchor="middle" font-size="17" font-weight="700" fill="#2e9e6b">1,150개 정리 ✓</text>
 
   <!-- Gmail 2 -->
   <text x="40" y="296" font-size="18" font-weight="700" fill="#333">Gmail 2</text>
   <rect x="160" y="274" width="113" height="32" rx="6" fill="#e5674f"/>
   <text x="283" y="296" font-size="16" fill="#333">3,000개쯤</text>
-  <rect x="545" y="274" width="150" height="32" rx="6" fill="none" stroke="#bbb" stroke-dasharray="6 4"/>
-  <text x="620" y="295" text-anchor="middle" font-size="14" fill="#999">[정리 후 개수]</text>
+  <text x="620" y="296" text-anchor="middle" font-size="17" font-weight="700" fill="#999">아직, 다음에</text>
 
   <text x="380" y="362" text-anchor="middle" font-size="13" fill="#aaa">Gmail은 AI랑 통화하면서 기준만 말하고 맡겼다</text>
 </svg>
